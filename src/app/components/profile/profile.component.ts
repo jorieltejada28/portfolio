@@ -92,6 +92,6 @@ export class ProfileComponent {
     },
   ];
 
-  resumeURL = 'assets/resume/updated resume.pdf';
+  resumeURL = 'assets/resume/JORIEL_TEJADA_RESUME.pdf';
   resumeFileName = 'Joriel_Tejada_Resume.pdf';
 }
